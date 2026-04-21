@@ -376,7 +376,11 @@ The test program verifies:
 
 **📸 Screenshot 1A:** Output of `./test_objects` showing all tests passing.
 
+<img width="928" height="257" alt="image" src="https://github.com/user-attachments/assets/45d5b7c9-cc04-4cda-a554-b20cf6fd3448" />
+
 **📸 Screenshot 1B:** `find .pes/objects -type f` showing the sharded directory structure.
+
+<img width="937" height="198" alt="image" src="https://github.com/user-attachments/assets/03c6c2ab-be5e-48a6-8f57-ef326f29793c" />
 
 ---
 
